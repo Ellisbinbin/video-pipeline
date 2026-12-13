@@ -1,0 +1,7 @@
+vendor/
+models/
+__pycache__/
+.cache/
+out/
+*.mp4
+*.wav

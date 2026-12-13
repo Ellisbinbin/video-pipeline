@@ -1,0 +1,86 @@
+# 讲稿真源 (YAML): 人可直接编辑; 每句唯一 ID; 改哪句只重做哪句。
+# 字段: id / text(旁白=字幕原文) / visual{type: title|statement|flow|compare}
+#       source(来源) / terms(术语) / status(已核|待核)
+meta:
+  title: 为什么第一口最好吃
+  series: 概念一分钟 · 经济学
+  theme: A-浅底学术
+sentences:
+  - id: S001
+    text: 渴了一下午，第一口水，简直是救命。
+    visual: {type: title, heading: 为什么第一口最好吃？, sub: 一个经济学概念，解释所有「越吃越没味」}
+    source: 生活观察引入
+    terms: []
+    status: 已核
+  - id: S002
+    text: 可喝到第五杯，你只想把它推开。明明是同一杯水。
+    visual: {type: statement, kicker: 同一杯水, heading: 第一口是救命，第五杯是负担}
+    source: 生活观察引入
+    terms: []
+    status: 已核
+  - id: S003
+    text: 经济学给这件事起了个名字，叫边际效用递减。
+    visual: {type: statement, kicker: 概念, heading: 边际效用递减, sub: 每多消费一单位，新增的满足感越来越小}
+    source: 曼昆《经济学原理》效用与边际效用定义
+    terms: [边际效用]
+    status: 已核
+  - id: S004
+    text: 先拆开看。效用，就是满足感；边际，就是「再多一个」。
+    visual: {type: flow, heading: 拆开看, nodes: ["效用 = 满足感", "边际 = 再多一个", "边际效用 = 多一个带来的满足感"]}
+    source: 曼昆《经济学原理》术语定义
+    terms: [效用, 边际]
+    status: 已核
+  - id: S005
+    text: 第一杯水解决的是口渴，满足感拉满。
+    visual: {type: flow, heading: 一杯一杯喝下去, nodes: ["第1杯：解渴，满足感最高", "第2杯：还行，没那么渴了", "第5杯：喝不下了"]}
+    source: 概念演绎示例
+    terms: [边际效用]
+    status: 已核
+  - id: S006
+    text: 第二杯，口渴已经缓解，新增的满足感就小了一截。
+    visual: {type: statement, kicker: 关键, heading: 变的不是水，是你的状态}
+    source: 概念演绎示例
+    terms: []
+    status: 已核
+  - id: S007
+    text: 注意，总满足感还在增加，只是增加得越来越慢。
+    visual: {type: compare, heading: 别混淆这两件事, left: {label: 总效用, items: [一直在涨, 涨得越来越慢]}, right: {label: 边际效用, items: [一直在跌, 跌到零甚至为负]}}
+    source: 曼昆《经济学原理》总效用与边际效用关系
+    terms: [总效用, 边际效用]
+    status: 已核
+  - id: S008
+    text: 这就是为什么自助餐吃到最后，再贵的菜，你只想摆摆手。
+    visual: {type: statement, kicker: 应用, heading: 自助餐的最后一盘，为什么不香了}
+    source: 概念应用示例
+    terms: []
+    status: 已核
+  - id: S009
+    text: 也是为什么，工资涨1000块，对月薪3000和月薪30000的人，感觉完全不同。
+    visual: {type: compare, heading: 同样涨1000块, left: {label: 月薪3000, items: [涨幅三分之一, 生活明显改善]}, right: {label: 月薪30000, items: [涨幅三十分之一, 几乎没感觉]}}
+    source: 概念应用示例；收入边际效用递减为经济学通说
+    terms: [边际效用]
+    status: 已核
+  - id: S010
+    text: 所以「多多益善」只对了一半：总量在涨，价值感在跌。
+    visual: {type: statement, kicker: 结论, heading: 多多益善，只对了一半}
+    source: 本集归纳
+    terms: []
+    status: 已核
+  - id: S011b
+    text: 刷短视频也一样：前几条是放松，刷到第50条，只剩下累。
+    visual: {type: flow, heading: 到处都是这条曲线, nodes: ["第1条：放松", "第10条：麻木", "第50条：只剩下累"]}
+    source: 概念应用示例
+    terms: [边际效用]
+    status: 已核
+  - id: S011c
+    text: 聪明的做法不是拼命加量，而是换一样东西，让边际效用重新变高。
+    visual: {type: statement, kicker: 怎么破, heading: 不是加量，是换一样}
+    source: 本集归纳
+    terms: [边际效用]
+    status: 已核
+  - id: S011
+    text: 下次你对一样东西失去兴趣，先别急着怪它变了。
+    visual: {type: statement, heading: 先别怪它变了, sub: 可能只是你的边际效用，跌到了零}
+    source: 本集归纳
+    terms: [边际效用]
+    status: 已核

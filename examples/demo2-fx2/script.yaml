@@ -1,0 +1,79 @@
+# 讲稿真源 (YAML): 逐句唯一 ID; 改哪句只重做哪句。
+meta:
+  title: 没回来的飞机
+  series: 概念一分钟 · 逻辑
+  theme: B-深底影院
+  fx2: true
+sentences:
+  - id: S001
+    text: 二战时，军方统计了返航轰炸机身上的弹孔。
+    visual: {type: fleet_title, heading: 没回来的飞机, sub: 一个统计陷阱，骗过无数聪明人}
+    source: 沃尔德二战飞机装甲研究，统计学经典案例
+    terms: []
+    status: 已核
+  - id: S002
+    text: 弹孔大多集中在机翼和机身，发动机和驾驶舱几乎没有。
+    visual: {type: holes, heading: 弹孔在哪里？}
+    source: 沃尔德案例通说
+    terms: []
+    status: 已核
+  - id: S003
+    text: 军官的结论很自然：哪里弹孔多，就给哪里加装甲。
+    visual: {type: armor_wrong, heading: 哪里多，补哪里}
+    source: 沃尔德案例通说
+    terms: []
+    status: 已核
+  - id: S004
+    text: 统计学家沃尔德说：正好反了。
+    visual: {type: reversal, heading: 正好反了}
+    source: 沃尔德案例通说
+    terms: []
+    status: 已核
+  - id: S005
+    text: 你统计的，只是活着回来的飞机。
+    visual: {type: sample_split, heading: 你只统计了回来的}
+    source: 概念核心
+    terms: [幸存者偏差]
+    status: 已核
+  - id: S006
+    text: 发动机没有弹孔，不是因为它安全。
+    visual: {type: engine_blank, heading: 没弹孔 = 安全？}
+    source: 概念核心
+    terms: []
+    status: 已核
+  - id: S007
+    text: 而是因为，发动机中弹的飞机，根本没能回来。
+    visual: {type: engine_hit, heading: 发动机中弹}
+    source: 概念核心
+    terms: []
+    status: 已核
+  - id: S008
+    text: 该加装甲的，恰恰是没弹孔的地方。
+    visual: {type: armor_compare, heading: 装甲该补在哪？}
+    source: 沃尔德案例通说
+    terms: []
+    status: 已核
+  - id: S009
+    text: 这叫幸存者偏差：只看活下来的样本，得出完全错误的结论。
+    visual: {type: concept_filter, heading: 幸存者偏差}
+    source: 统计学概念定义
+    terms: [幸存者偏差]
+    status: 已核
+  - id: S010
+    text: 成功人士谈经验，你听到的，全是活下来的人。
+    visual: {type: stage, heading: 台上全是活下来的}
+    source: 概念应用示例
+    terms: [幸存者偏差]
+    status: 已核
+  - id: S011
+    text: 用同样方法失败的人，不会上台告诉你。
+    visual: {type: path_fail, heading: 同样的方法}
+    source: 概念应用示例
+    terms: []
+    status: 已核
+  - id: S012
+    text: 下次听到结论，先问一句：没被统计进去的，是谁？
+    visual: {type: missing_question, heading: 没被统计的，是谁？}
+    source: 概念应用
+    terms: [幸存者偏差]
+    status: 已核
