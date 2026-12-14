@@ -1,0 +1,6 @@
+meta: {title: 中性夹具, series: 测试系列, theme: A-浅底学术}
+sentences:
+  - {id: S001, text: 第一句旁白。, visual: {type: title, heading: 标题, sub: 副标题}, status: 已核}
+  - {id: S002, text: 第二句旁白。, visual: {type: statement, heading: 陈述}, status: 已核}
+  - {id: S003, text: 第三句旁白。, visual: {type: flow, heading: 流程, nodes: [甲, 乙]}, status: 已核}
+  - {id: S004, text: 第四句旁白。, visual: {type: compare, heading: 对比, left: {label: 左, items: [一]}, right: {label: 右, items: [二]}}, status: 已核}

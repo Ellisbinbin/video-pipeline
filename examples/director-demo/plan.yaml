@@ -1,0 +1,65 @@
+# Phase4 端到端样片: 手写的导演方案 (结构化模拟 AI 输出, 未调用真实 AI)。
+# 用法: python3 vp.py direct examples/director-demo/plan.yaml examples/director-demo
+#       python3 vp.py build examples/director-demo && python3 vp.py qa examples/director-demo
+# plan 里写 status 无效 (防跳步): 转换一律待审核, 经 vp.py review --approve 受控通过。
+schema_version: 1
+input:
+  topic: 把待办清单写短一点
+  audience: 每天被待办清单压着走的人
+  duration_sec: 50
+  aspect: "9:16"
+  style: 浅底学术
+  purpose: 学会用三件事上限管理一天
+  series: 导演层演示
+  motion: fx
+structure:
+  - {section: 开场, goal: 点题, 指出清单越长越不动}
+  - {section: 展开, goal: 给出三件事上限的做法}
+  - {section: 对比, goal: 对照长清单与短清单}
+  - {section: 收束, goal: 落到今天就能做的一步}
+shots:
+  - id: S001
+    section: 开场
+    narration: 待办清单越写越长，人却越来越不想动。问题往往不在自律，而在清单本身。
+    visual: {type: title, heading: 把待办清单写短一点, sub: 一天只留三件事}
+    shot: 标题大字开场, 副标题点出方法
+    assets: []
+    source: 演示文案 (无外部事实引用)
+  - id: S002
+    section: 开场
+    narration: 清单有二十件事的时候，大脑看到的不是计划，而是一堵墙。于是最容易的那件先被划掉，重要的反而一直拖着。
+    visual: {type: statement, kicker: 问题, heading: 长清单像一堵墙, sub: 容易的先做, 重要的一直拖}
+    shot: 陈述句大字, 小字补充后果
+    assets:
+      - {kind: image, description: "可选: 一张写满的清单照片作背景 (当前版本不使用图片, 仅登记需求)", source: 待人工准备, required: false}
+    source: 演示文案 (无外部事实引用)
+  - id: S003
+    section: 展开
+    narration: 做法很简单：每天早上只挑三件最重要的事写下来。挑的时候问自己，今天只做完一件，哪件最值？
+    visual: {type: flow, heading: 三件事上限, nodes: [先列全部, 只挑三件, 按值排序]}
+    shot: 流程三节点依次点亮
+    assets: []
+    source: 演示文案 (无外部事实引用)
+  - id: S004
+    section: 展开
+    narration: 其余的事不是删掉，而是移到明天再看。清单变短，不是因为事情变少，而是因为今天的目标变清楚了。
+    visual: {type: statement, kicker: 关键, heading: 不是删掉, 是排队, sub: 其余的移到明天再看}
+    shot: 陈述句大字定格
+    assets: []
+    source: 演示文案 (无外部事实引用)
+  - id: S005
+    section: 对比
+    narration: 长清单带来的是焦虑和挑软柿子，短清单带来的是顺序和完成感。同一天，两种完全不同的感受。
+    visual: {type: compare, heading: 长清单还是短清单,
+             left: {label: 二十件事, items: [看着焦虑, 先做容易的, 重要的一直拖]},
+             right: {label: 三件事, items: [顺序清楚, 先做最值的, 做完有完成感]}}
+    shot: 左右两栏对照
+    assets: []
+    source: 演示文案 (无外部事实引用)
+  - id: S006
+    section: 收束
+    narration: 明天早上，试着只写三件事。清单短了，人反而走得远。
+    visual: {type: statement, kicker: 收束, heading: 只写三件事, sub: 清单短了, 人走得远}
+    shot: 收束句定格
+    assets: []
+    source: 演示文案 (无外部事实引用)

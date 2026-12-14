@@ -43,7 +43,7 @@ python3 vp.py directions <项目目录> <输出目录>  # 三套方向样张
 - C 级不硬编码：60-30-10、固定切点频率、卡拉 OK 字幕、完播基准线——均无证据，未采用。
 
 ## 配音裁决
-- 采用 Piper（MIT）+ zh_CN-huayan-medium 音色，纯 CPU 本地合成，零成本、可商用；模型在 `models/`，依赖在 `vendor/`（约 196MB，可删后 `pip install piper-tts` 重装）。
+- 采用 piper-tts（GPL-3.0-or-later，非 MIT）+ zh_CN-huayan-medium 音色（模型许可待核，见 THIRD_PARTY_NOTICES.md），纯 CPU 本地合成、零调用成本；模型在 `models/`，依赖在 `vendor/`（约 196MB，可删后 `pip install piper-tts` 重装）。
 - 读音词典 `pronunciation.json`（多音字短语替换，仅影响合成不影响字幕）+ 数字转中文读法；逐句合成、逐句可重做。
 - CosyVoice/Qwen3-TTS：本机无 GPU，未实测安装，按调研判断 CPU 跑不动/不划算，未采用。
 - Edge-TTS：无商用授权，禁用，未作占位。

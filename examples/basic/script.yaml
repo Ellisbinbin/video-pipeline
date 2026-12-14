@@ -1,0 +1,36 @@
+# 中性入门示例: 无固定题材, 占位文案演示四种通用场景 + fx 动效。
+# 复制本目录改文案即可开始自己的项目。字段说明见 README / SKILL.md。
+meta:
+  title: 入门示例
+  series: 示例系列
+  theme: A-浅底学术
+  fx: true
+  # output: "9:16"        # 可选画幅: 9:16(默认) / 16:9 / 1:1
+  # theme_custom: {accent: "#0E7C66"}   # 可选: 覆盖主题色
+sentences:
+  - id: S001
+    text: 这是标题场景，适合开场点题。
+    visual: {type: title, heading: 在这里写标题, sub: 一句副标题补充说明}
+    source: 示例占位
+    terms: []
+    status: 已核
+  - id: S002
+    text: 这是陈述场景，一句话讲清一个观点。
+    visual: {type: statement, kicker: 小标签, heading: 核心观点写在这里, sub: 需要时加一句解释}
+    source: 示例占位
+    terms: []
+    status: 已核
+  - id: S003
+    text: 这是流程场景，按顺序展示步骤。
+    visual: {type: flow, heading: 三个步骤, nodes: [第一步, 第二步, 第三步]}
+    source: 示例占位
+    terms: []
+    status: 已核
+  - id: S004
+    text: 这是对比场景，左右两栏对照说明。
+    visual: {type: compare, heading: 两种方案对比,
+             left: {label: 方案甲, items: [特点一, 特点二]},
+             right: {label: 方案乙, items: [特点一, 特点二]}}
+    source: 示例占位
+    terms: []
+    status: 已核
