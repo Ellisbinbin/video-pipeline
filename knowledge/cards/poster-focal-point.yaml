@@ -1,0 +1,24 @@
+id: poster-focal-point
+title: 海报视觉焦点
+domain: graphic
+tags:
+- 海报
+- 焦点
+- 构图
+principle: 一张海报一个第一焦点, 其余元素为它让路或引导向它
+applies_when: 海报/封面/主视觉
+check: 缩小看, 第一眼落点是否唯一且正确
+defects:
+- 多个元素同等抢眼
+- 焦点落在无关装饰上
+fixes:
+- 砍掉竞争元素
+- 用大小/对比/位置独尊焦点
+exceptions: 拼贴风可多焦点, 须有整体秩序
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+rule_type: advisory
+content_status: draft
+source_status: unverified
+schema_version: 1

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1334" viewBox="0 0 750 1334">
+<metadata>{&quot;font_mode&quot;: &quot;editable&quot;, &quot;fonts&quot;: [{&quot;family&quot;: &quot;Noto Serif SC&quot;, &quot;available&quot;: true, &quot;generic&quot;: false, &quot;matched&quot;: &quot;Noto Serif CJK SC&quot;, &quot;canonical&quot;: &quot;Noto Serif CJK SC&quot;, &quot;path&quot;: &quot;/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc&quot;, &quot;fingerprint&quot;: &quot;93069d8e9e45d515&quot;}, {&quot;family&quot;: &quot;Noto Sans SC&quot;, &quot;available&quot;: true, &quot;generic&quot;: false, &quot;matched&quot;: &quot;Noto Sans CJK SC&quot;, &quot;canonical&quot;: &quot;Noto Sans CJK SC&quot;, &quot;path&quot;: &quot;/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc&quot;, &quot;fingerprint&quot;: &quot;b76b0433203017ca&quot;}]}</metadata>
+<rect width="750" height="1334" fill="#1c1a17"/>
+<rect id="gold-bar" x="60" y="300" width="180" height="10" fill="#c9a45c"/>
+<text id="masthead" x="60" y="240" font-family="&#x27;Noto Serif CJK SC&#x27;, serif" font-size="150" font-weight="700" fill="#f3ead9"><tspan x="60" dy="0">LOVE</tspan></text>
+<text id="names" x="60" y="618" font-family="&#x27;Noto Serif CJK SC&#x27;, serif" font-size="58" font-weight="700" fill="#f3ead9"><tspan x="60" dy="0">林小满 &amp; 陈一舟</tspan></text>
+<text id="note" x="60" y="686" font-family="&#x27;Noto Serif CJK SC&#x27;, serif" font-size="26" font-weight="400" fill="#d8cbb2"><tspan x="60" dy="0">诚邀您见证我们的婚礼</tspan></text>
+<text id="date" x="60" y="1014" font-family="&#x27;Noto Sans CJK SC&#x27;, sans-serif" font-size="34" font-weight="700" fill="#c9a45c"><tspan x="60" dy="0">2026年12月24日 星期四 16:30</tspan></text>
+<text id="venue" x="60" y="1078" font-family="&#x27;Noto Serif CJK SC&#x27;, serif" font-size="28" font-weight="400" fill="#d8cbb2"><tspan x="60" dy="0">东方市 · 海边礼堂</tspan></text>
+</svg>

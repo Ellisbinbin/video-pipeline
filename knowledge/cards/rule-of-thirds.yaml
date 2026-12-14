@@ -1,0 +1,28 @@
+id: rule-of-thirds
+title: 构图三分法
+domain: photo
+tags:
+- 构图
+- 摄影
+- 视频
+principle: 主体置于三分线交点附近, 画面张力与平衡优于正中死板
+applies_when: 摄影/视频取景
+check: 主体是否在交点区; 地平线是否避开正中
+defects:
+- 主体正中且无对称意图
+- 地平线切头
+- 头顶留白失衡
+fixes:
+- 取景时开九宫格
+- 后期裁切微调主体位置
+- 运动方向留空间
+exceptions: 对称构图/仪式感画面正中反而成立
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+  refs:
+  - "John Thomas Smith, Remarks on Rural Scenery (1797): 三分法出处"
+rule_type: style
+content_status: reviewed
+source_status: partial
+schema_version: 1

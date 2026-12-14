@@ -1,0 +1,24 @@
+id: brand-recognition
+title: 品牌识别
+domain: graphic
+tags:
+- 品牌
+- 识别
+- 一致性
+principle: '识别来自重复: 主色/字体/图形母题在各物料中稳定复现'
+applies_when: 系列物料/品牌延展
+check: 遮住logo, 还认得出是谁的物料吗
+defects:
+- 每张海报换一套视觉语言
+- 母题变形到认不出
+fixes:
+- 固定主色与母题
+- 建物料模板复用
+exceptions: 大促可有季节变体, 母题不丢
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+rule_type: style
+content_status: draft
+source_status: unverified
+schema_version: 1

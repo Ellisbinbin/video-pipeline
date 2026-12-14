@@ -1,0 +1,24 @@
+id: color-emotion
+title: 色彩情绪
+domain: graphic
+tags:
+- 色彩
+- 情绪
+- 氛围
+principle: '色彩先传情绪后传信息: 冷暖/明度/饱和共同定调, 须与主题情绪一致'
+applies_when: 定主色与氛围时
+check: 遮住文字只看色块, 情绪是否与主题相符
+defects:
+- 喜庆主题用灰冷色
+- 高饱和满版刺眼无重点
+fixes:
+- 先定情绪词再选色相
+- 主色一、辅色一、点缀一
+exceptions: 反差用色可作创意, 须有理由
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+rule_type: style
+content_status: draft
+source_status: unverified
+schema_version: 1

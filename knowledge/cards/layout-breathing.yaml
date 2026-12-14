@@ -1,0 +1,24 @@
+id: layout-breathing
+title: 版式呼吸感
+domain: graphic
+tags:
+- 留白
+- 呼吸
+- 版式
+principle: '元素间距与边距决定松紧气质: 疏可走马, 密不透风, 忌不上不下'
+applies_when: 一切版面定稿前
+check: 看四边边距与组间距, 是否成体系而非随手
+defects:
+- 边距过小贴边窒息
+- 间距平均无分组
+fixes:
+- 边距≥内间距
+- 组内紧组间松
+exceptions: 极繁主义故意填满是风格
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+rule_type: style
+content_status: draft
+source_status: unverified
+schema_version: 1

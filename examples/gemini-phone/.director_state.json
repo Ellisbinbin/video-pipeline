@@ -1,0 +1,47 @@
+{
+ "version": 2,
+ "shots": {
+  "S001": "8cda865ca47683e6",
+  "S002": "dbedabe4a65e4869",
+  "S003": "45af636c7bcefc38",
+  "S004": "9c67dcac16242ec0",
+  "S005": "b3cb7cdccbe528f5"
+ },
+ "review_log": [
+  {
+   "time": "2026-12-14T09:32:41+00:00",
+   "action": "approve",
+   "shot_id": "S001",
+   "from": "待审核",
+   "to": "已通过"
+  },
+  {
+   "time": "2026-12-14T09:32:41+00:00",
+   "action": "approve",
+   "shot_id": "S002",
+   "from": "待审核",
+   "to": "已通过"
+  },
+  {
+   "time": "2026-12-14T09:32:41+00:00",
+   "action": "approve",
+   "shot_id": "S003",
+   "from": "待审核",
+   "to": "已通过"
+  },
+  {
+   "time": "2026-12-14T09:32:41+00:00",
+   "action": "approve",
+   "shot_id": "S004",
+   "from": "待审核",
+   "to": "已通过"
+  },
+  {
+   "time": "2026-12-14T09:32:41+00:00",
+   "action": "approve",
+   "shot_id": "S005",
+   "from": "待审核",
+   "to": "已通过"
+  }
+ ]
+}

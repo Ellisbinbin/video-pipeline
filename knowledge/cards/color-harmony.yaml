@@ -1,0 +1,28 @@
+id: color-harmony
+title: 色彩统一
+domain: common
+tags:
+- 色彩
+- 色调
+- 统一
+principle: 减少色相数量并统一色温, 画面更整体; 一主一辅一强调
+applies_when: 平面/摄影调色/视频调色
+check: 数主色相个数; 冷暖是否打架
+defects:
+- 色相过多显脏
+- 色温不一致
+- 强调色到处都是
+fixes:
+- 限定2-3个主色相
+- 统一白平衡/色温
+- 强调色只给核心信息
+exceptions: 撞色风格可故意冲突, 但须控制面积比
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+  refs:
+  - "Johannes Itten, The Art of Color (1961): 色彩和谐体系"
+rule_type: style
+content_status: reviewed
+source_status: partial
+schema_version: 1

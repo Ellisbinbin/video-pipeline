@@ -1,0 +1,23 @@
+# 评测集 v1: 检索命中评测 (非审美判定评测)。kind: positive正例/negative反例场景/boundary边界
+# expect_cards: 检索应命中的知识卡; expect_rule_type: 期望判定类型
+cases:
+- {id: e01, kind: positive, scene: 海报主标题不突出, query: 层级, domain: graphic, expect_cards: [visual-hierarchy], expect_rule_type: advisory}
+- {id: e02, kind: negative, scene: 请帖日期写错, query: 信息, domain: graphic, expect_cards: [information-accuracy], expect_rule_type: hard}
+- {id: e03, kind: negative, scene: 请帖地点埋在花纹里找不到, query: 请帖, domain: graphic, expect_cards: [invitation-hierarchy], expect_rule_type: hard}
+- {id: e04, kind: positive, scene: 杂志版面元素参差, query: 网格, domain: graphic, expect_cards: [grid-system], expect_rule_type: advisory}
+- {id: e05, kind: negative, scene: 文字块居中左对齐混用, query: 对齐, domain: graphic, expect_cards: [alignment], expect_rule_type: advisory}
+- {id: e06, kind: positive, scene: 标题正文字体似是而非, query: 字体, domain: graphic, expect_cards: [type-pairing, type-hierarchy], expect_rule_type: advisory}
+- {id: e07, kind: negative, scene: 正文行行打架, query: 行距, domain: graphic, expect_cards: [leading-tracking], expect_rule_type: advisory}
+- {id: e08, kind: boundary, scene: 婚礼请帖用了灰冷色是风格还是错误, query: 情绪, domain: graphic, expect_cards: [color-emotion], expect_rule_type: style}
+- {id: e09, kind: negative, scene: 人物头顶贴边, query: 裁切, domain: graphic, expect_cards: [image-cropping], expect_rule_type: advisory}
+- {id: e10, kind: negative, scene: 图标线框填充混用, query: 图标, domain: graphic, expect_cards: [icon-consistency], expect_rule_type: advisory}
+- {id: e11, kind: negative, scene: 海报塞满小字远看不清, query: 密度, domain: graphic, expect_cards: [information-density], expect_rule_type: advisory}
+- {id: e12, kind: boundary, scene: 系列海报每张换语言认不出品牌, query: 品牌, domain: graphic, expect_cards: [brand-recognition], expect_rule_type: style}
+- {id: e13, kind: positive, scene: 海报多个元素同等抢眼, query: 焦点, domain: graphic, expect_cards: [poster-focal-point], expect_rule_type: advisory}
+- {id: e14, kind: boundary, scene: 版面贴边窒息还是极繁风格, query: 呼吸, domain: graphic, expect_cards: [layout-breathing], expect_rule_type: style}
+- {id: e15, kind: positive, scene: 版面太挤没有留白, query: 留白, domain: graphic, expect_cards: [white-space], expect_rule_type: advisory}
+- {id: e16, kind: negative, scene: 字幕太小看不清, query: 字幕, domain: video, expect_cards: [subtitle-readability], expect_rule_type: hard}
+- {id: e17, kind: negative, scene: 镜头间人物服装变了, query: 连续, domain: video, expect_cards: [shot-continuity], expect_rule_type: hard}
+- {id: e18, kind: positive, scene: 风景照主体放正中呆板, query: 三分, domain: photo, expect_cards: [rule-of-thirds], expect_rule_type: style}
+- {id: e19, kind: boundary, scene: 全片色相太多太乱, query: 色彩, domain: graphic, expect_cards: [color-harmony, color-contrast], expect_rule_type: style}
+- {id: e20, kind: positive, scene: 动效节奏拖沓, query: 节奏, domain: motion, expect_cards: [motion-rhythm], expect_rule_type: style}

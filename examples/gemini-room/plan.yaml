@@ -1,0 +1,52 @@
+schema_version: 1
+input:
+  topic: 怎么把房间收拾得不反弹
+  audience: 租房年轻人
+  duration_sec: 50
+  aspect: "9:16"
+  style: 扁平图表
+  purpose: 掌握顺手归位和动线收纳法，让租来的小房间长期保持整洁
+  series: 租房生活实用指南
+  motion: fx
+structure:
+  - {section: 开场, goal: 点题，共鸣刚收拾完就乱的痛点}
+  - {section: 展开, goal: 给出顺应习惯的三步不反弹收纳法}
+  - {section: 对比, goal: 对照咬牙大扫除与顺手归位的差别}
+  - {section: 收束, goal: 落到今晚立刻能改的一个角落}
+shots:
+  - id: S001
+    section: 开场
+    narration: 租房最扎心的事莫过于，周末花了一下午把屋子收拾得干干净净，结果周一刚下班，快递盒、外套和充电线又铺了一地，三天不到就彻底打回原形。
+    visual: {type: title, heading: 怎么把房间收拾得不反弹, sub: 别再和自己的习惯打架}
+    shot: 标题大字开场，副标题点出破局思路
+    assets: []
+    source: 原创口播文案 (无外部事实引用)
+  - id: S002
+    section: 开场
+    narration: 房间老反弹，真不是因为你懒，而是收纳方式在跟你的习惯打架。东西藏得太深、步骤太繁琐，下班累得不想动的时候，人自然会顺手往桌上一扔。
+    visual: {type: statement, kicker: 痛点, heading: 不是你懒，是收纳太费劲, sub: 藏得太深，下班只想顺手一扔}
+    shot: 陈述句大字定格，小字补充原因
+    assets:
+      - {kind: image, description: "可选: 租房桌面杂物与收纳筐对比插画 (当前版本不使用图片，仅登记需求)", source: 待人工准备, required: false}
+    source: 原创口播文案 (无外部事实引用)
+  - id: S003
+    section: 展开
+    narration: 想让房间不反弹，记住三个动作：先顺着日常动线定位置，再把高频用品改成一伸手就能拿放，最后给每类杂物只留一个固定筐，装满就果断清理。
+    visual: {type: flow, heading: 不反弹收纳三步, nodes: [顺动线定位置, 高频物一伸手, 固定筐满就清]}
+    shot: 流程三节点依次点亮
+    assets: []
+    source: 日常空间整理方法整理 (动线收纳原则)
+  - id: S004
+    section: 对比
+    narration: 以前靠咬牙大扫除，盖子叠盒子看着整齐，拿取却费劲，很快又乱；现在靠顺手归位，门口放杂物盘、床边挂脏衣篮，花三秒放回去，根本不用硬扛。
+    visual: {type: compare, heading: 咬牙大扫除 vs 顺手归位, left: {label: 咬牙大扫除, items: [盒子层层加盖, 拿取步骤繁琐, 三天打回原形]}, right: {label: 顺手归位, items: [门口放杂物盘, 床边挂脏衣篮, 三秒放回不费力]}}
+    shot: 左右两栏对照
+    assets: []
+    source: 原创口播文案 (无外部事实引用)
+  - id: S005
+    section: 收束
+    narration: 别再指望周末突击整理了。今晚挑出房间里最爱堆东西的那个角落，顺手摆上一个敞口收纳筐，只要把归位成本降到最低，你的小屋就能一直清爽。
+    visual: {type: statement, kicker: 今晚就做, heading: 给乱角落摆个敞口筐, sub: 归位成本降到最低，房间自然清爽}
+    shot: 收束句定格
+    assets: []
+    source: 原创口播文案 (无外部事实引用)

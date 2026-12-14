@@ -1,0 +1,28 @@
+id: motion-rhythm
+title: 动效节奏
+domain: motion
+tags:
+- 动效
+- 节奏
+- 转场
+principle: '动效服务信息层级: 入场顺序=阅读顺序, 时长与缓动决定质感'
+applies_when: 动态海报/视频包装/UI动效
+check: 元素是否按重要性依次出现; 是否有无意义乱动
+defects:
+- 所有元素同时动
+- 动效抢内容注意力
+- 缓动生硬线性到底
+fixes:
+- 分层错峰入场
+- 用缓出曲线
+- 动效总时长克制
+exceptions: 故障风/实验动效可故意破坏节奏
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+  refs:
+  - "Frank Thomas & Ollie Johnston, The Illusion of Life (1981): timing 时序原则"
+rule_type: style
+content_status: reviewed
+source_status: partial
+schema_version: 1

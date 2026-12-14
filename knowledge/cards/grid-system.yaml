@@ -1,0 +1,26 @@
+id: grid-system
+title: 网格系统
+domain: graphic
+tags:
+- 网格
+- 版式
+- 对齐
+principle: 用列/行/间距的隐形骨架组织元素, 秩序感来自一致的对齐基准
+applies_when: 海报/杂志/请帖/信息图等一切版面
+check: 画出元素边缘延长线, 是否落在少数几条基准线上
+defects:
+- 元素各对各的, 边缘参差
+- 间距忽大忽小无规律
+fixes:
+- 先定边距与列数再放元素
+- 间距取同一基数的倍数
+exceptions: 实验排版可故意破格, 但须看得出是故意
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+  refs:
+  - "Josef Müller-Brockmann, Grid Systems in Graphic Design (1981)"
+rule_type: advisory
+content_status: reviewed
+source_status: partial
+schema_version: 1

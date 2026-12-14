@@ -1,0 +1,37 @@
+{
+  "source": "examples/gemini-compound/plan.yaml",
+  "title": "复利为什么越早开始越好",
+  "narrations": 5,
+  "shots": 9,
+  "duration_sec": 66.62,
+  "narration_to_shots": {
+    "S001": [
+      "S001.1",
+      "S001.2"
+    ],
+    "S002": [
+      "S002.1",
+      "S002.2"
+    ],
+    "S003": [
+      "S003"
+    ],
+    "S004": [
+      "S004.1",
+      "S004.2"
+    ],
+    "S005": [
+      "S005.1",
+      "S005.2"
+    ]
+  },
+  "issues": [
+    {
+      "level": "advisory",
+      "code": "duration_deviation",
+      "message": "总时长 66.6s 与目标 50s 偏差 33%",
+      "ref": ""
+    }
+  ],
+  "hard_count": 0
+}

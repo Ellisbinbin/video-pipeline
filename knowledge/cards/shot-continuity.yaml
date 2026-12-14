@@ -1,0 +1,31 @@
+id: shot-continuity
+title: 镜头连续性
+domain: video
+tags:
+- 镜头
+- 剪辑
+- 连续性
+principle: 相邻镜头人物/场景/服装/光线/动作方向须连续, 否则观众出戏
+applies_when: 视频剪辑/AI视频拼接
+check: 逐镜核对人物外观/光线方向/动作衔接
+defects:
+- 人物换装换脸
+- 光线方向跳变
+- 动作方向反转(越轴)
+fixes:
+- 分镜表锁定人物与场景描述
+- 生成时固定种子/参考图
+- 转场掩盖不连续
+exceptions: 蒙太奇/跳切是故意的不连续, 须有节奏意图
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+  refs:
+  - "Bordwell & Thompson, Film Art: An Introduction: 连续性剪辑与 180 度规则"
+rule_type: hard
+objective_condition: 相邻镜头同一人物服装/外观、场景、光线方向或动作方向出现无叙事理由的跳变
+applicability: 叙事连续的视频剪辑与 AI 视频拼接
+exception_conditions: 蒙太奇/跳切/闪回等有明确节奏或叙事意图的不连续; 抽象/实验影像不适用
+content_status: reviewed
+source_status: partial
+schema_version: 1

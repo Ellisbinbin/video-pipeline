@@ -1,0 +1,27 @@
+id: invitation-hierarchy
+title: 请帖信息层级
+domain: graphic
+tags:
+- 请帖
+- 层级
+- 信息
+principle: '请帖核心信息序: 谁/何时/何地, 须一眼可得; 装饰让位于信息'
+applies_when: 电子请帖/邀请函
+check: 5秒内能否说出新人/日期/地点
+defects:
+- 日期地点埋在装饰里
+- 姓名不如花纹醒目
+fixes:
+- 日期地点放大加粗独立成行
+- 装饰降对比退后
+exceptions: 纯艺术请帖可弱化, 须另附信息卡
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+rule_type: hard
+objective_condition: 核心信息 (谁/何时/何地) 缺失, 或 5 秒扫视中目标读者无法定位其中任一项
+applicability: 以传达活动信息为目的的请帖/邀请函
+exception_conditions: 纯艺术收藏型请帖可弱化, 须另附信息卡完整承载核心信息; 内部草稿不适用
+content_status: draft
+source_status: unverified
+schema_version: 1

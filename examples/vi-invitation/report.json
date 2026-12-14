@@ -1,0 +1,29 @@
+{
+  "brief": {
+    "names": "林小满 & 陈一舟",
+    "date": "2026年12月24日 星期四 16:30",
+    "venue": "东方市 · 海边礼堂",
+    "note": "诚邀您见证我们的婚礼"
+  },
+  "directions": {
+    "a": {
+      "issues": [],
+      "hard": 0
+    },
+    "b": {
+      "issues": [],
+      "hard": 0
+    },
+    "c": {
+      "issues": [],
+      "hard": 0
+    }
+  },
+  "local_edit": {
+    "changed_layers": [
+      "date"
+    ],
+    "others_unchanged": true,
+    "issues_after": []
+  }
+}

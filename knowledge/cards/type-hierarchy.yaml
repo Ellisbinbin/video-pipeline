@@ -1,0 +1,28 @@
+id: type-hierarchy
+title: 字体层级
+domain: graphic
+tags:
+- 字体
+- 排版
+- 层级
+principle: 字号/字重/字距/行距共同编码层级, 一套版式字体种类宜少
+applies_when: 一切含文字的设计
+check: 数一数用了几种字体与字号; 层级差是否一眼可辨
+defects:
+- 字体种类过多
+- 字号差太小分不清主次
+- 行距过挤或过散
+fixes:
+- 字体不超过2-3种
+- 字号用比例阶梯
+- 行距1.4-1.8倍字号
+exceptions: 展示型海报可用特大字距与极端字号差作风格
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+  refs:
+  - "Robert Bringhurst, The Elements of Typographic Style (1992): 字号与层级体系"
+rule_type: advisory
+content_status: reviewed
+source_status: partial
+schema_version: 1

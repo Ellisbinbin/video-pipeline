@@ -1,0 +1,26 @@
+id: leading-tracking
+title: 行距字距
+domain: graphic
+tags:
+- 行距
+- 字距
+- 排版
+principle: '行距决定可读性与呼吸, 字距随字号反向调整: 大字收紧, 小字放松'
+applies_when: 一切成段文字
+check: 眯眼看灰度是否均匀, 行间是否粘连或散架
+defects:
+- 行距过小行行打架
+- 大标题字距过宽显松散
+fixes:
+- 正文行距约字号1.4-1.8倍起调
+- 标题字距微收, 小字微放
+exceptions: 竖排/书法体另有规矩
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+  refs:
+  - "Robert Bringhurst, The Elements of Typographic Style (1992): 行距与字距"
+rule_type: advisory
+content_status: reviewed
+source_status: partial
+schema_version: 1

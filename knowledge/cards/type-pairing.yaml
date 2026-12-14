@@ -1,0 +1,24 @@
+id: type-pairing
+title: 字体搭配
+domain: graphic
+tags:
+- 字体
+- 搭配
+- 排版
+principle: '标题与正文字体须有明确分工: 对比够大或同族不同字重, 避免似是而非'
+applies_when: 标题+正文并存的版面
+check: 数全版字体族数, 超过3族即警惕
+defects:
+- 两种相近无衬线混用像出错
+- 装饰字体用于长正文
+fixes:
+- 一版面≤2字体族
+- 靠字重字号拉层级而非换字体
+exceptions: 品牌规范指定字体时从规范
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+rule_type: advisory
+content_status: draft
+source_status: unverified
+schema_version: 1

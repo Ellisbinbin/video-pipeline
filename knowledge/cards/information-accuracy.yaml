@@ -1,0 +1,29 @@
+id: information-accuracy
+title: 信息准确门禁
+domain: graphic
+tags:
+- 门禁
+- 文字
+- 准确
+principle: 日期/姓名/价格等硬信息错误一票否决, 不被美观抵消
+applies_when: 请帖/海报/信息图
+check: 逐字核对必需文字与源数据; 数字单独复核
+defects:
+- 日期星期对不上
+- 姓名错字
+- AI生成图内文字乱码
+fixes:
+- 文字后期排版不让AI生成
+- 硬信息清单逐项打勾
+- 交付前第二人复核
+exceptions: '无例外: 硬错误不允许以风格为由保留'
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+rule_type: hard
+objective_condition: 必需文字与源数据逐字比对不一致 (日期/星期/姓名/价格/电话任一不符) 即判定错误, 不依赖审美判断
+applicability: 含硬信息的请帖/海报/信息图/价签, 且源数据可得时
+exception_conditions: 无例外; 源数据本身未确认时判定为待核实而非通过, 艺术化改写须另附信息卡且不得改动硬信息
+content_status: draft
+source_status: unverified
+schema_version: 1

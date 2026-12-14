@@ -1,0 +1,28 @@
+id: white-space
+title: 留白
+domain: graphic
+tags:
+- 留白
+- 版式
+- 呼吸感
+principle: 留白是主动设计元素, 决定呼吸感与高级感, 不是没填满
+applies_when: 海报/请帖/杂志等平面
+check: 元素间距是否成系统; 边缘留白是否大于内部间距
+defects:
+- 元素贴边
+- 间距忽大忽小
+- 满版塞满无喘息
+fixes:
+- 建立间距阶梯(4/8/16/32)
+- 先定边距再排内容
+- 删减非必需元素
+exceptions: 信息密集型版式(报纸/数据表)留白让位于信息量
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+  refs:
+  - "格式塔知觉组织原理 (Wertheimer, 1923): 邻近性原理 (间距决定分组)"
+rule_type: advisory
+content_status: reviewed
+source_status: partial
+schema_version: 1

@@ -1,0 +1,28 @@
+id: color-contrast
+title: 色彩对比
+domain: common
+tags:
+- 色彩
+- 对比
+- 可读性
+principle: 对比决定可读性与焦点; 明度对比比色相对比更基础
+applies_when: 文字与背景/主体与环境
+check: 灰度化后主体与文字是否仍可辨; 文字对比度是否达标
+defects:
+- 浅字压浅底
+- 纯色相差异无明度差
+- 高饱和色互相打架
+fixes:
+- 先拉明度差再调色相
+- 文字加深色蒙版或描边
+- 限制主色数量
+exceptions: 低对比可营造柔和氛围, 但关键信息不可牺牲
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+  refs:
+  - "W3C WCAG 2.2 SC 1.4.3 Contrast (Minimum): 正文 4.5:1, 大字 3:1"
+rule_type: advisory
+content_status: reviewed
+source_status: partial
+schema_version: 1

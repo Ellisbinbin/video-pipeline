@@ -1,0 +1,391 @@
+{
+  "source": "media-generation-coast-1-0-2b9920ce-27c0-4217-a438-75ae7a50ce39.webp",
+  "original": {
+    "kind": "image_observation",
+    "disclaimer": "观察指标, 非审美判定: 数值描述像素统计, 不构成质量结论。",
+    "size": [
+      1152,
+      2048
+    ],
+    "aspect_ratio": 0.5625,
+    "mode": "RGB",
+    "analysis_size": [
+      288,
+      512
+    ],
+    "luminance": {
+      "mean": 98.42,
+      "std": 31.63,
+      "p5": 55,
+      "p50": 93,
+      "p95": 154,
+      "shadow_frac": 0.1259,
+      "midtone_frac": 0.8741,
+      "highlight_frac": 0.0,
+      "histogram16": [
+        0.0089,
+        0.0025,
+        0.0051,
+        0.1093,
+        0.1718,
+        0.2341,
+        0.1602,
+        0.0886,
+        0.0959,
+        0.1092,
+        0.0143,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "color": {
+      "average_rgb": [
+        90,
+        101,
+        111
+      ],
+      "average_hex": "#5a656f",
+      "dominant": [
+        {
+          "rgb": [
+            73,
+            87,
+            99
+          ],
+          "hex": "#495763",
+          "frac": 0.2928
+        },
+        {
+          "rgb": [
+            43,
+            64,
+            86
+          ],
+          "hex": "#2b4056",
+          "frac": 0.2166
+        },
+        {
+          "rgb": [
+            96,
+            105,
+            114
+          ],
+          "hex": "#606972",
+          "frac": 0.2153
+        },
+        {
+          "rgb": [
+            156,
+            151,
+            146
+          ],
+          "hex": "#9c9792",
+          "frac": 0.1386
+        },
+        {
+          "rgb": [
+            128,
+            133,
+            137
+          ],
+          "hex": "#808589",
+          "frac": 0.1368
+        }
+      ],
+      "saturation_mean": 68.64
+    },
+    "sharpness_laplacian_var": 85.08,
+    "noise_estimate": 2.11,
+    "saliency": {
+      "centroid": [
+        0.472,
+        0.761
+      ],
+      "spread": [
+        0.307,
+        0.191
+      ],
+      "frac": 0.0814
+    }
+  },
+  "versions": {
+    "grade_a": {
+      "chain": {
+        "version": 1,
+        "ops": [
+          {
+            "op": "exposure",
+            "factor": 1.12
+          },
+          {
+            "op": "contrast",
+            "factor": 1.08
+          },
+          {
+            "op": "saturation",
+            "factor": 0.85
+          }
+        ]
+      },
+      "output": "grade_a.jpg",
+      "output_size": [
+        1152,
+        2048
+      ],
+      "observation": {
+        "kind": "image_observation",
+        "disclaimer": "观察指标, 非审美判定: 数值描述像素统计, 不构成质量结论。",
+        "size": [
+          1152,
+          2048
+        ],
+        "aspect_ratio": 0.5625,
+        "mode": "RGB",
+        "analysis_size": [
+          288,
+          512
+        ],
+        "luminance": {
+          "mean": 108.97,
+          "std": 38.15,
+          "p5": 57,
+          "p50": 102,
+          "p95": 177,
+          "shadow_frac": 0.1032,
+          "midtone_frac": 0.8968,
+          "highlight_frac": 0.0,
+          "histogram16": [
+            0.0101,
+            0.002,
+            0.0049,
+            0.0863,
+            0.1291,
+            0.1711,
+            0.1862,
+            0.1182,
+            0.0711,
+            0.0723,
+            0.0935,
+            0.0553,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "color": {
+          "average_rgb": [
+            100,
+            111,
+            122
+          ],
+          "average_hex": "#646f7a",
+          "dominant": [
+            {
+              "rgb": [
+                81,
+                95,
+                108
+              ],
+              "hex": "#515f6c",
+              "frac": 0.3019
+            },
+            {
+              "rgb": [
+                47,
+                68,
+                90
+              ],
+              "hex": "#2f445a",
+              "frac": 0.222
+            },
+            {
+              "rgb": [
+                109,
+                118,
+                127
+              ],
+              "hex": "#6d767f",
+              "frac": 0.2069
+            },
+            {
+              "rgb": [
+                178,
+                173,
+                168
+              ],
+              "hex": "#b2ada8",
+              "frac": 0.1354
+            },
+            {
+              "rgb": [
+                147,
+                151,
+                155
+              ],
+              "hex": "#93979b",
+              "frac": 0.1338
+            }
+          ],
+          "saturation_mean": 65.41
+        },
+        "sharpness_laplacian_var": 99.82,
+        "noise_estimate": 2.47,
+        "saliency": {
+          "centroid": [
+            0.475,
+            0.758
+          ],
+          "spread": [
+            0.305,
+            0.187
+          ],
+          "frac": 0.0887
+        }
+      }
+    },
+    "grade_b": {
+      "chain": {
+        "version": 1,
+        "ops": [
+          {
+            "op": "crop_ratio",
+            "ratio": "4:5",
+            "anchor": "center"
+          },
+          {
+            "op": "exposure",
+            "factor": 0.92
+          },
+          {
+            "op": "contrast",
+            "factor": 1.18
+          },
+          {
+            "op": "saturation",
+            "factor": 1.25
+          }
+        ]
+      },
+      "output": "grade_b.jpg",
+      "output_size": [
+        1152,
+        1440
+      ],
+      "observation": {
+        "kind": "image_observation",
+        "disclaimer": "观察指标, 非审美判定: 数值描述像素统计, 不构成质量结论。",
+        "size": [
+          1152,
+          1440
+        ],
+        "aspect_ratio": 0.8,
+        "mode": "RGB",
+        "analysis_size": [
+          410,
+          512
+        ],
+        "luminance": {
+          "mean": 99.22,
+          "std": 31.19,
+          "p5": 58,
+          "p50": 93,
+          "p95": 151,
+          "shadow_frac": 0.1169,
+          "midtone_frac": 0.8831,
+          "highlight_frac": 0.0,
+          "histogram16": [
+            0.0016,
+            0.0051,
+            0.0084,
+            0.1018,
+            0.2257,
+            0.1775,
+            0.1164,
+            0.1114,
+            0.1412,
+            0.1109,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "color": {
+          "average_rgb": [
+            90,
+            101,
+            113
+          ],
+          "average_hex": "#5a6571",
+          "dominant": [
+            {
+              "rgb": [
+                145,
+                141,
+                137
+              ],
+              "hex": "#918d89",
+              "frac": 0.2712
+            },
+            {
+              "rgb": [
+                52,
+                84,
+                115
+              ],
+              "hex": "#345473",
+              "frac": 0.1942
+            },
+            {
+              "rgb": [
+                99,
+                110,
+                124
+              ],
+              "hex": "#636e7c",
+              "frac": 0.1857
+            },
+            {
+              "rgb": [
+                83,
+                85,
+                89
+              ],
+              "hex": "#535559",
+              "frac": 0.1788
+            },
+            {
+              "rgb": [
+                44,
+                66,
+                88
+              ],
+              "hex": "#2c4258",
+              "frac": 0.17
+            }
+          ],
+          "saturation_mean": 82.7
+        },
+        "sharpness_laplacian_var": 55.93,
+        "noise_estimate": 1.37,
+        "saliency": {
+          "centroid": [
+            0.467,
+            0.786
+          ],
+          "spread": [
+            0.308,
+            0.237
+          ],
+          "frac": 0.063
+        }
+      }
+    }
+  }
+}

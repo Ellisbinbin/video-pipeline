@@ -1,0 +1,23 @@
+id: icon-consistency
+title: 图标一致性
+domain: graphic
+tags:
+- 图标
+- 一致性
+principle: 同一组图标须同线宽/同圆角/同视觉重量/同风格语言
+applies_when: 图标组/功能入口/信息图
+check: 并排看图标, 谁跳出来谁不一致
+defects:
+- 线框与填充混用
+- 大小按像素等大但视觉不等重
+fixes:
+- 同套图标库取用
+- 按视觉面积微调大小
+exceptions: 品牌图标规范优先
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+rule_type: advisory
+content_status: draft
+source_status: unverified
+schema_version: 1

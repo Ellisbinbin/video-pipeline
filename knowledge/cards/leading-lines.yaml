@@ -1,0 +1,28 @@
+id: leading-lines
+title: 视觉引导线
+domain: photo
+tags:
+- 构图
+- 引导
+- 空间
+principle: 线条/透视/明暗梯度把视线引向主体, 制造空间纵深
+applies_when: 风景/建筑/场景图
+check: 视线是否被自然带到主体; 线条是否指向画外
+defects:
+- 线条把视线带出画面
+- 引导线与主体无关
+- 透视歪斜显业余
+fixes:
+- 调整机位让线条汇聚主体
+- 裁切去掉干扰线条
+- 建筑图校正透视
+exceptions: 抽象画面可无线条引导
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+  refs:
+  - "格式塔知觉组织原理 (Wertheimer, 1923): 连续性原理"
+rule_type: advisory
+content_status: reviewed
+source_status: partial
+schema_version: 1

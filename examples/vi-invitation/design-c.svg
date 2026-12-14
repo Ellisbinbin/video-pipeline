@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1334" viewBox="0 0 750 1334">
+<metadata>{&quot;font_mode&quot;: &quot;editable&quot;, &quot;fonts&quot;: [{&quot;family&quot;: &quot;Noto Serif SC&quot;, &quot;available&quot;: true, &quot;generic&quot;: false, &quot;matched&quot;: &quot;Noto Serif CJK SC&quot;, &quot;canonical&quot;: &quot;Noto Serif CJK SC&quot;, &quot;path&quot;: &quot;/usr/share/fonts/opentype/noto/NotoSerifCJK-Regular.ttc&quot;, &quot;fingerprint&quot;: &quot;93069d8e9e45d515&quot;}]}</metadata>
+<rect width="750" height="1334" fill="#f7e8e0"/>
+<ellipse id="blob-1" cx="570.0" cy="200.0" rx="140.0" ry="140.0" fill="#eec9b8"/>
+<ellipse id="blob-2" cx="160.0" cy="1100.0" rx="120.0" ry="120.0" fill="#e3d3c2"/>
+<text id="kicker" x="250" y="330" font-family="&#x27;Noto Serif CJK SC&#x27;, serif" font-size="30" font-weight="400" fill="#9a6a52"><tspan x="250" dy="0">婚礼邀请</tspan></text>
+<text id="names" x="130" y="520" font-family="&#x27;Noto Serif CJK SC&#x27;, serif" font-size="60" font-weight="700" fill="#6b4232"><tspan x="130" dy="0">林小满 &amp; 陈一舟</tspan></text>
+<text id="note" x="190" y="608" font-family="&#x27;Noto Serif CJK SC&#x27;, serif" font-size="28" font-weight="400" fill="#7d5546"><tspan x="190" dy="0">诚邀您见证我们的婚礼</tspan></text>
+<text id="date" x="150" y="832" font-family="&#x27;Noto Serif CJK SC&#x27;, serif" font-size="32" font-weight="400" fill="#6b4232"><tspan x="150" dy="0">2026年12月24日 星期四 16:30</tspan></text>
+<text id="venue" x="230" y="908" font-family="&#x27;Noto Serif CJK SC&#x27;, serif" font-size="28" font-weight="400" fill="#7d5546"><tspan x="230" dy="0">东方市 · 海边礼堂</tspan></text>
+</svg>

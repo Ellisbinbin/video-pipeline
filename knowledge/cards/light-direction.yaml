@@ -1,0 +1,26 @@
+id: light-direction
+title: 光影方向
+domain: photo
+tags:
+- 光影
+- 摄影
+- 氛围
+principle: '光的方向决定质感与情绪: 侧光塑形, 逆光氛围, 顶光压抑, 顺光平淡'
+applies_when: 摄影/视频/生成图提示词
+check: 看阴影方向与硬度; 主体立体感是否成立
+defects:
+- 光线平而无层次
+- 阴影方向互相矛盾(AI图常见)
+- 面部阴阳脸失控
+fixes:
+- 选清晨/傍晚斜射光
+- 补光或反光板控制光比
+- 生成图在提示词写明光源方向
+exceptions: 纪实摄影光线不可控时以真实瞬间优先
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+rule_type: advisory
+content_status: draft
+source_status: unverified
+schema_version: 1

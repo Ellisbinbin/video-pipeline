@@ -1,0 +1,63 @@
+# 语义评测集 (G2 整改 R4): 同义改写问题, 不含期望卡的标签原词 (测试强制校验),
+# 用分词重叠打分 (CJK 二元组 TF-IDF) 排名, 测语义泛化而非标签子串命中。
+cases:
+- {id: s01, query: 海报上好几处都一样显眼，眼睛不知道先看哪，活动名反而被埋没, expect_cards: [visual-hierarchy]}
+- {id: s02, query: 请帖上婚礼日子和礼拜几对不上，客人会跑错天, expect_cards: [information-accuracy]}
+- {id: s03, query: 婚礼邀请卡做得很花，新人名字日期地点找半天找不到, expect_cards: [invitation-hierarchy]}
+- {id: s04, query: 杂志页面里图片和段落边缘参差，间距一会儿宽一会儿窄, expect_cards: [grid-system]}
+- {id: s05, query: 标题靠中间、正文靠左边、落款又靠右，整页看着散, expect_cards: [alignment]}
+- {id: s06, query: 标题和正文用的字形太像，分不清是故意还是弄错了, expect_cards: [type-pairing]}
+- {id: s07, query: 正文每一行都贴得很紧，读着串行；大标题字母又拉得太开, expect_cards: [leading-tracking]}
+- {id: s08, query: 庆祝开业的画面用了灰蓝色，看着冷清不热闹, expect_cards: [color-emotion]}
+- {id: s09, query: 人物照片头顶紧贴画面上边，下巴下面却空一大截, expect_cards: [image-cropping]}
+- {id: s10, query: 一组小符号有的描边有的实心，粗细圆角都不一样, expect_cards: [icon-consistency]}
+- {id: s11, query: 一张宣传单塞了几十行小字，站在三米外什么都读不到, expect_cards: [information-density]}
+- {id: s12, query: 同一家店每期海报换一套颜色和字样，老顾客认不出来, expect_cards: [brand-recognition]}
+- {id: s13, query: 宣传画上产品、人物、口号一样大，第一眼不知道看什么, expect_cards: [poster-focal-point]}
+- {id: s14, query: 页面四边都贴满了，元素之间挤得喘不过气, expect_cards: [layout-breathing]}
+- {id: s15, query: 画面里空的地方太少，所有东西都堆在一起显得廉价, expect_cards: [white-space]}
+- {id: s16, query: 短片底部的台词字太小，手机上眯着眼也读不完, expect_cards: [subtitle-readability]}
+- {id: s17, query: 前一个画面演员穿红裙，下一个画面突然变蓝裙，观众出戏, expect_cards: [shot-continuity]}
+- {id: s18, query: 风景照里山峰正好摆在画面正中央，看着呆板没张力, expect_cards: [rule-of-thirds]}
+- {id: s19, query: 画面里红绿蓝紫什么颜色都有，冷暖混在一起显得脏, expect_cards: [color-harmony]}
+- {id: s20, query: 浅黄色小字压在白色背景上，几乎看不见, expect_cards: [color-contrast]}
+- {id: s21, query: 铁轨和河岸的线条把目光带向远方的主体，画面有纵深, expect_cards: [leading-lines]}
+- {id: s22, query: 人像一半脸亮一半脸黑，影子方向互相矛盾，看着假, expect_cards: [light-direction]}
+- {id: s23, query: 页面元素一股脑同时蹦出来，动画快慢生硬，抢了内容风头, expect_cards: [motion-rhythm]}
+- {id: s24, query: 标题和正文大小差不多，读者分不清哪句最重要, expect_cards: [type-hierarchy]}
+- {id: s25, query: 菜单上价格比菜名还醒目，客人先看到数字找不到菜, expect_cards: [visual-hierarchy]}
+- {id: s26, query: 竖屏短片底部的话被平台按钮挡住一半, expect_cards: [subtitle-readability]}
+- {id: s27, query: 人物往左走，下一个画面突然往右走，方向反了, expect_cards: [shot-continuity]}
+- {id: s28, query: 海报上电话号码少了一位，价格也和店里标的不一样, expect_cards: [information-accuracy]}
+- {id: s29, query: 表格和图片的左右边缘不在一条线上，页面显得乱, expect_cards: [grid-system]}
+- {id: s30, query: 灰字放在灰背景上，远看融成一片, expect_cards: [color-contrast]}
+- {id: s31, query: 名片上内容全挤在中间一团，四周空得不均匀, expect_cards: [white-space]}
+- {id: s32, query: 价签一会儿贴左一会儿贴右，货架看着毛糙, expect_cards: [alignment]}
+- {id: s33, query: 画册每页边距都不一样，翻起来跳来跳去, expect_cards: [grid-system]}
+- {id: s34, query: 小标题只比正文大一丁点，扫一眼分不出段落头, expect_cards: [type-hierarchy]}
+- {id: s35, query: 段落密密麻麻像一堵墙，行与行之间透不过气, expect_cards: [leading-tracking]}
+- {id: s36, query: 店面招牌用了七八种颜色，每种都想当主角, expect_cards: [color-harmony]}
+- {id: s37, query: 深蓝底上印黑字，凑近才勉强认得出, expect_cards: [color-contrast]}
+- {id: s38, query: 拍人像时人头卡在画面中间，地平线也横在正中间, expect_cards: [rule-of-thirds]}
+- {id: s39, query: 走廊两侧的门框一层层往里收，目光被带到尽头的人, expect_cards: [leading-lines]}
+- {id: s40, query: 弹窗蹦出来又弹回去，速度忽快忽慢显得廉价, expect_cards: [motion-rhythm]}
+- {id: s41, query: 上一秒杯子在左手，下一秒到了右手，中间没交代, expect_cards: [shot-continuity]}
+- {id: s42, query: 竖屏里底下的台词一行塞二十多个字，还没读完就换了, expect_cards: [subtitle-readability]}
+- {id: s43, query: 展板上贴了上百条说明，观众站远处只看得见一片字, expect_cards: [information-density]}
+- {id: s44, query: 宣传单上模特、产品、优惠信息全一样抢眼, expect_cards: [poster-focal-point]}
+- {id: s45, query: 婚宴邀请卡上酒店地址藏在装饰花边后面，客人找不到, expect_cards: [invitation-hierarchy]}
+- {id: s46, query: 连锁店每家门头样式都不同，路过根本认不出是同一家, expect_cards: [brand-recognition]}
+- {id: s47, query: 应用里的小符号有的圆有的方，线条粗细差很多, expect_cards: [icon-consistency]}
+- {id: s48, query: 合影里最边上的人被切掉半个身子, expect_cards: [image-cropping]}
+- {id: s49, query: 产品照影子朝左，背景光却从右边来，看着别扭, expect_cards: [light-direction]}
+- {id: s50, query: 标题用了很花哨的字形，正文又换另一种花哨的，互相打架, expect_cards: [type-pairing]}
+# F4 独立标注: 第一标注者 Muse (建题时标注 expect_cards);
+# 第二标注者 Gemini 独立复标 (由主代理后续执行, 复标前不得看 expect_cards)。
+# 每题复标结果写入 case 的 annotator_2 / annotator_2_cards 字段;
+# 与 expect_cards 不一致时在 disagreements 登记, 裁决后才改 expect_cards。
+annotation:
+  annotator_1: Muse
+  annotator_2: Gemini
+  annotator_2_status: pending
+  disagreement_format: {case_id: sXX, annotator_1_cards: [], annotator_2_cards: [], resolution: "保留/改标/删题 + 理由", resolved_by: ""}
+  disagreements: []

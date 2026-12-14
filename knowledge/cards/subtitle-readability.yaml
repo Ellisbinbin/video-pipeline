@@ -1,0 +1,31 @@
+id: subtitle-readability
+title: 字幕可读性
+domain: video
+tags:
+- 字幕
+- 视频
+- 可读性
+principle: '字幕须在静音/小屏/快速扫视下可读: 字号够大/对比够强/单行短'
+applies_when: 竖屏短视频
+check: '手机真机看: 字号/行长/与画面底部的冲突'
+defects:
+- 字太小
+- 单行过长换行乱
+- 字幕压主体或被平台UI遮挡
+fixes:
+- 单行控制字数
+- 描边或半透明底
+- 避开平台安全区
+exceptions: 电影字幕规范与短视频不同, 不可直接套
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+  refs:
+  - "W3C WCAG 2.2 SC 1.2.2 Captions / SC 1.4.3 对比度"
+rule_type: hard
+objective_condition: 目标设备真机观看时字幕被平台 UI 遮挡、单行溢出, 或字号/对比使正常视力读者无法在停留时间内读完
+applicability: 带字幕的竖屏短视频与移动端播放
+exception_conditions: 影院字幕遵循影院规范另行判定; 纯装饰性文字不算字幕
+content_status: reviewed
+source_status: partial
+schema_version: 1

@@ -1,0 +1,25 @@
+id: alignment
+title: 对齐
+domain: graphic
+tags:
+- 对齐
+- 版式
+principle: 每个元素都应与画面中另一元素有视觉联系, 避免随意摆放
+applies_when: 文字块/图片/图标混排时
+check: '逐个元素问: 它和谁对齐? 答不出即问题'
+defects:
+- 居中左对齐混用无理由
+- 小数点/基线不对齐
+fixes:
+- 全版只选一种主对齐方式
+- 用参考线吸附
+exceptions: 无
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+  refs:
+  - "格式塔知觉组织原理 (Wertheimer, 1923): 连续性/邻近性分组"
+rule_type: advisory
+content_status: reviewed
+source_status: partial
+schema_version: 1

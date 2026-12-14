@@ -1,0 +1,160 @@
+title: 复利为什么越早开始越好
+duration: 66.621
+narrations:
+- id: S001
+  text: 刚工作那几年，很多人觉得工资不多，攒不下几个钱，打算等以后赚大了再理财。其实在复利这件事上，你手里最值钱的筹码不是本金，而是时间。
+  start: 0.0
+  end: 13.448275862068966
+- id: S002
+  text: 复利的本质很简单，就是利滚利。前几年收益看起来慢得像蜗牛，但只要时间拉得够长，后面利息自己赚出来的钱，会远远超过你存进去的本金。
+  start: 13.448275862068966
+  end: 26.689655172413794
+- id: S003
+  text: 把复利拆开看就三步：先尽早投出一笔小钱，接着把每年赚到的收益继续留进去滚，最后耐心等时间把曲线拉陡，让增长真正跑出加速度来。
+  start: 26.689655172413794
+  end: 39.51724137931035
+- id: S004
+  text: 假设年化回报百分之五，二十五岁开始每月攒一千元，坚持三十年就能滚出八十多万；可要是拖到三十五岁再起步，想拿一样多，每月就得攒两倍。
+  start: 39.51724137931035
+  end: 52.96551724137932
+- id: S005
+  text: 所以千万别嫌现在能攒下的钱少，复利最怕的不是起点低，而是你一直等。这个月发工资那天，先定投一笔不影响生活的小钱，让时间开始替你打工。
+  start: 52.96551724137932
+  end: 66.62068965517243
+shots:
+- id: S001.1
+  start: 0.0
+  end: 7.448275862068966
+  visual:
+    type: title
+    heading: 复利为什么越早开始越好
+    sub: 最值钱的筹码是时间
+  description: 标题大字开场，副标题亮出核心观点
+  narration_ids:
+  - S001
+  asset_ids: []
+- id: S001.2
+  start: 7.448275862068966
+  end: 13.448275862068966
+  visual:
+    type: title
+    heading: 复利为什么越早开始越好
+    sub: 最值钱的筹码是时间
+  description: 标题大字开场，副标题亮出核心观点
+  narration_ids:
+  - S001
+  asset_ids: []
+- id: S002.1
+  start: 13.448275862068966
+  end: 16.551724137931036
+  visual:
+    type: statement
+    kicker: 原理
+    heading: 复利的本质是利滚利
+    sub: 前期慢如蜗牛，后期收益反超本金
+  description: 陈述句大字，小字补充曲线特征
+  narration_ids:
+  - S002
+  asset_ids:
+  - A001
+- id: S002.2
+  start: 16.551724137931036
+  end: 26.689655172413794
+  visual:
+    type: statement
+    kicker: 原理
+    heading: 复利的本质是利滚利
+    sub: 前期慢如蜗牛，后期收益反超本金
+  description: 陈述句大字，小字补充曲线特征
+  narration_ids:
+  - S002
+  asset_ids:
+  - A001
+- id: S003
+  start: 26.689655172413794
+  end: 39.51724137931035
+  visual:
+    type: flow
+    heading: 复利启动三步
+    nodes:
+    - 尽早小额投入
+    - 收益继续滚存
+    - 等时间拉陡曲线
+  description: 流程三节点依次点亮
+  narration_ids:
+  - S003
+  asset_ids: []
+- id: S004.1
+  start: 39.51724137931035
+  end: 47.37931034482759
+  visual:
+    type: compare
+    heading: 晚十年起步差多少
+    left:
+      label: 25 岁开始
+      items:
+      - 每月攒1000元
+      - 坚持30年
+      - 终值约83万元
+    right:
+      label: 35 岁开始
+      items:
+      - 每月需攒2000元
+      - 坚持20年
+      - 终值约82万元
+  description: 左右两栏数字对照
+  narration_ids:
+  - S004
+  asset_ids: []
+- id: S004.2
+  start: 47.37931034482759
+  end: 52.96551724137931
+  visual:
+    type: compare
+    heading: 晚十年起步差多少
+    left:
+      label: 25 岁开始
+      items:
+      - 每月攒1000元
+      - 坚持30年
+      - 终值约83万元
+    right:
+      label: 35 岁开始
+      items:
+      - 每月需攒2000元
+      - 坚持20年
+      - 终值约82万元
+  description: 左右两栏数字对照
+  narration_ids:
+  - S004
+  asset_ids: []
+- id: S005.1
+  start: 52.96551724137932
+  end: 59.79310344827587
+  visual:
+    type: statement
+    kicker: 行动
+    heading: 别等有钱再开始
+    sub: 发薪日留一笔小钱，让时间替你打工
+  description: 收束句定格
+  narration_ids:
+  - S005
+  asset_ids: []
+- id: S005.2
+  start: 59.79310344827587
+  end: 66.62068965517243
+  visual:
+    type: statement
+    kicker: 行动
+    heading: 别等有钱再开始
+    sub: 发薪日留一笔小钱，让时间替你打工
+  description: 收束句定格
+  narration_ids:
+  - S005
+  asset_ids: []
+assets:
+  A001:
+    kind: image
+    path: ''
+    required: false
+    description: '可选: 复利指数增长曲线示意图 (当前版本不使用图片，仅登记需求)'

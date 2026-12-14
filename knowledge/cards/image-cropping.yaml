@@ -1,0 +1,24 @@
+id: image-cropping
+title: 图片裁切
+domain: graphic
+tags:
+- 裁切
+- 图片
+- 构图
+principle: '裁切决定叙事: 保留主体与视线方向空间, 切点避开关节与面部关键处'
+applies_when: 图片入版/封面图
+check: 主体视线/运动方向前方是否留空间, 切点是否尴尬
+defects:
+- 头顶贴边
+- 在脖子/关节处切断
+fixes:
+- 按主体朝向留白
+- 宁可裁狠不要裁暧昧
+exceptions: 特写式大胆裁切是风格选择
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+rule_type: advisory
+content_status: draft
+source_status: unverified
+schema_version: 1

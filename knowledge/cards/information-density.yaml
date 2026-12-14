@@ -1,0 +1,26 @@
+id: information-density
+title: 信息密度
+domain: graphic
+tags:
+- 密度
+- 信息
+- 版式
+principle: '单位面积信息量须与阅读场景匹配: 远看少而大, 近读可密但须分组'
+applies_when: 海报/展板/请帖/信息图
+check: 退后三步或缩小到手机宽, 核心信息是否还成立
+defects:
+- 海报塞满小字
+- 该密的信息图大片空置
+fixes:
+- 先定阅读距离再定字数
+- 密则分组加小标题
+exceptions: 无
+source:
+  type: 通用设计原理
+  note: 平面设计通行原理的归纳, 非单一出处引用; 具体教材出处待逐条核实后补 (见 SOURCE_REGISTRY.md)
+  refs:
+  - "Richard E. Mayer, Multimedia Learning: 一致性原则 (无关材料损害理解)"
+rule_type: advisory
+content_status: reviewed
+source_status: partial
+schema_version: 1

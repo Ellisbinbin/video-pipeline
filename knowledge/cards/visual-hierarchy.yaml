@@ -1,0 +1,28 @@
+id: visual-hierarchy
+title: 视觉层级
+domain: common
+tags:
+- 层级
+- 版式
+- 构图
+principle: 用大小/位置/色彩/对比/空间组织信息重要性, 视线先落核心信息
+applies_when: 一切有主次信息的画面
+check: 眯眼或缩小看, 第一视觉落点是否与核心信息一致
+defects:
+- 主标题不突出
+- 装饰抢注意力
+- 层级混乱多头并列
+fixes:
+- 拉开字号字重差
+- 减少同级元素
+- 用留白隔离主信息
+exceptions: 实验艺术可故意打破层级制造张力
+source:
+  type: 通用设计原理
+  note: 设计/摄影/影视通行原理的归纳, 非单一出处引用; 具体教材出处待 Phase1 知识工程逐条核实后补
+  refs:
+  - "Richard E. Mayer, Multimedia Learning: 信号原则 (signaling); 格式塔图形-背景"
+rule_type: advisory
+content_status: reviewed
+source_status: partial
+schema_version: 1
