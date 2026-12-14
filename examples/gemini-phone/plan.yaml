@@ -1,0 +1,52 @@
+schema_version: 1
+input:
+  topic: 为什么手机越刷越累
+  audience: 睡前刷手机的人
+  duration_sec: 52
+  aspect: "9:16"
+  style: 深底影院
+  purpose: 理解睡前刷手机越刷越累的原因，换成更轻松的放松方式
+  series: 睡眠与注意力观察
+  motion: fx2
+structure:
+  - {section: 开场, goal: 点题，指出睡前刷手机越刷越累的反差}
+  - {section: 展开, goal: 拆解高频刺激导致大脑疲惫的循环}
+  - {section: 对比, goal: 对照刷信息流与真正放松的区别}
+  - {section: 收束, goal: 给出今晚睡前就能试的小改变}
+shots:
+  - id: S001
+    section: 开场
+    narration: 你有没有发现，白天累得要死，晚上躺在床上刷手机，本想放松一下，结果越刷脑子越沉、眼睛越酸，整个人反而比睡前更疲惫了。
+    visual: {type: title, heading: 为什么手机越刷越累, sub: 你以为在放松，其实在耗电}
+    shot: 标题大字开场，副标题点出反差
+    assets: []
+    source: 原创口播文案 (无外部事实引用)
+  - id: S002
+    section: 开场
+    narration: 因为刷短视频根本不是大脑在休息，而是它在高速加班。十几秒切一个画面，情绪跟着大起大落，你的注意力一直在被动消耗，根本停不下来。
+    visual: {type: statement, kicker: 真相, heading: 大脑一直在高速加班, sub: 画面高频切换，注意力被动消耗}
+    shot: 陈述句大字定格，小字补充原因
+    assets:
+      - {kind: image, description: "可选: 暗光环境下刷手机的剪影照片作背景 (当前版本不使用图片，仅登记需求)", source: 待人工准备, required: false}
+    source: 原创口播文案 (无外部事实引用)
+  - id: S003
+    section: 展开
+    narration: 睡前刷手机是个恶性循环：手指一滑，新鲜感刺激多巴胺分泌；刺激一过，空虚感马上追上来，逼着你继续往下刷，直到彻底透支掉原本的困意。
+    visual: {type: flow, heading: 越刷越累的循环, nodes: [手指滑动刺激, 空虚感马上追上, 透支原本困意]}
+    shot: 流程三节点依次点亮
+    assets: []
+    source: 行为心理学常识整理 (多巴胺奖赏机制)
+  - id: S004
+    section: 对比
+    narration: 同样是睡前半小时，刷信息流是不断往脑子里塞新刺激，越刷越清醒越焦虑；而真正的休息是减少输入，让思绪慢慢降速，身体才能顺利进入睡眠。
+    visual: {type: compare, heading: 假放松还是真休息, left: {label: 睡前刷手机, items: [持续塞入新刺激, 越刷越清醒, 带着焦虑入睡]}, right: {label: 真正的休息, items: [主动减少输入, 思绪慢慢降速, 自然进入睡眠]}}
+    shot: 左右两栏对照
+    assets: []
+    source: 原创口播文案 (无外部事实引用)
+  - id: S005
+    section: 收束
+    narration: 今晚不妨试个小改变：睡前半小时把手机放远一点，换成听一段轻音乐、发会儿呆，或者翻几页纸质书。给大脑留出一段安静的缓冲，你才真的歇过来了。
+    visual: {type: statement, kicker: 今晚就试, heading: 睡前半小时放下手机, sub: 留出安静缓冲，才算真正歇过来}
+    shot: 收束句定格
+    assets: []
+    source: 原创口播文案 (无外部事实引用)

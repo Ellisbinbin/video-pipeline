@@ -258,3 +258,36 @@ class TestPlanner(unittest.TestCase):
         with self.assertRaises(director.PlannerError) as cm:
             director.run_planner(Bad(), dict(INPUT), max_retries=1)
         self.assertEqual(cm.exception.kind, "invalid_output"); self.assertEqual(len(calls), 2)
+
+class TestDurationBudget(unittest.TestCase):
+    def test_budget_50s_5shots(self):
+        total, per_shot = director.narration_budget(50, 5)
+        # (50 - 5*0.35) * 290/60 = 233.2 -> 233; 均值 46
+        self.assertEqual((total, per_shot), (233, 46))
+
+    def test_budget_bad_shot_count(self):
+        for n in (0, -1, 2.5, True):
+            with self.assertRaises(ValueError, msg=str(n)):
+                director.narration_budget(50, n)
+
+    def test_constraints_text_carries_numbers(self):
+        text = director.planner_duration_constraints(dict(INPUT, duration_sec=50), 5)
+        for token in ("50 秒", "233 字", "46 字"):
+            self.assertIn(token, text)
+
+    def test_checklist_warns_at_30pct_over(self):
+        # 复现 2026-12-14 Gemini 样片: 目标 50s, 旁白约 325 字 -> 预计约 69s
+        p = plan(); p["input"]["duration_sec"] = 50
+        p["shots"][0]["narration"] = "旁" * 160
+        p["shots"][1]["narration"] = "白" * 165
+        text = director.review_checklist(p)
+        self.assertIn("⚠ 超目标", text)
+        self.assertIn("需删约", text)
+
+    def test_checklist_no_warn_within_tolerance(self):
+        p = plan(); p["input"]["duration_sec"] = 50
+        p["shots"][0]["narration"] = "旁" * 115
+        p["shots"][1]["narration"] = "白" * 115
+        text = director.review_checklist(p)
+        self.assertNotIn("⚠ 超目标", text)
+        self.assertNotIn("⚠ 低于目标", text)

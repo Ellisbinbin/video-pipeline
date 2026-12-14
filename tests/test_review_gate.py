@@ -1,6 +1,6 @@
 """Phase4c 审核防跳步测试: plan 自报/删日志/伪造状态攻击、受控 review、
 必需素材 build+qa 双拦截、旧项目兼容。不依赖真实 TTS (build 在配音前拦截)。"""
-import io, json, shutil, sys, tempfile, unittest
+import io, json, subprocess, sys, tempfile, unittest
 from contextlib import redirect_stdout
 from pathlib import Path
 
@@ -19,6 +19,17 @@ def make_proj(td, plan_obj=None):
                          encoding="utf-8")
     director.direct(plan_path, out)
     return out
+
+def make_final_mp4(out):
+    """自备最小真实成片 (1080x1920/yuv420p/带音轨), 供 qa 走完检查项。
+    不依赖工作区遗留产物 (examples/*/out 已 gitignore, 干净检出不存在)。"""
+    final = out / "out/final.mp4"; final.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.check_call(["ffmpeg", "-y", "-v", "error",
+        "-f", "lavfi", "-i", "color=c=black:s=1080x1920:r=24:d=1",
+        "-f", "lavfi", "-i", "sine=frequency=440:duration=1",
+        "-vf", "format=yuv420p", "-c:v", "libx264", "-preset", "ultrafast",
+        "-c:a", "aac", "-shortest", str(final)])
+    return final
 
 def load_doc(out):
     return C.yaml.safe_load((out / "script.yaml").read_text(encoding="utf-8"))
@@ -120,9 +131,8 @@ class TestMissingAssetGate(unittest.TestCase):
             with self.assertRaises(ValueError) as cm:
                 vp.build(out)
             self.assertIn("必需素材缺失", str(cm.exception))
-            # qa: 放一个真实成片让 qa 走到检查项, 必需素材项应 FAIL
-            (out / "out").mkdir(exist_ok=True)
-            shutil.copy(ROOT / "examples/basic/out/final.mp4", out / "out/final.mp4")
+            # qa: 自备最小真实成片让 qa 走到检查项, 必需素材项应 FAIL
+            make_final_mp4(out)
             buf = io.StringIO()
             with redirect_stdout(buf):
                 ok = vp.qa(out)
@@ -133,8 +143,7 @@ class TestMissingAssetGate(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             p = plan(); p["shots"][1]["assets"][0]["required"] = False
             out = make_proj(td, p)
-            (out / "out").mkdir(exist_ok=True)
-            shutil.copy(ROOT / "examples/basic/out/final.mp4", out / "out/final.mp4")
+            make_final_mp4(out)
             buf = io.StringIO()
             with redirect_stdout(buf): vp.qa(out)
             self.assertIn("PASS 审核转换日志合法", buf.getvalue())  # 待审核+空日志一致

@@ -186,6 +186,29 @@ def estimate_shot_sec(shot):
 def estimate_total_sec(plan):
     return sum(estimate_shot_sec(s) for s in plan["shots"])
 
+# 时长偏差容忍带: 2026-12-14 Gemini 三样片预计超目标约 30% 却未触发旧的
+# 50% 警告, 故收紧到 15%; 超带时审核清单给出要删/补的旁白字数。
+DURATION_TOLERANCE = 0.15
+
+def narration_budget(duration_sec, shot_count):
+    """目标时长 -> 旁白总字数预算 (含标点, 与 estimate 同口径)。
+    扣掉每镜头句间停顿后按 CHARS_PER_SEC 反推; 返回 (总字数上限, 单镜头均值)。
+    给外部 Planner (Gemini/GPT) 写提示词时用, 避免只给秒数、模型不反推字数。"""
+    if not isinstance(shot_count, int) or isinstance(shot_count, bool) or shot_count < 1:
+        raise ValueError("shot_count 须为正整数")
+    speech_sec = duration_sec - shot_count * C.PAUSE_SEC
+    total = max(int(speech_sec * CHARS_PER_SEC), 0)
+    return total, total // shot_count
+
+def planner_duration_constraints(inp, shot_count=5):
+    """给外部 Planner 的时长硬约束文本 (可直接拼进提示词)。"""
+    validate_director_input(inp)
+    total, per_shot = narration_budget(inp["duration_sec"], shot_count)
+    return (f"时长硬约束: 目标 {inp['duration_sec']} 秒, 共 {shot_count} 个镜头。"
+            f"旁白按约 {CHARS_PER_SEC:.1f} 字/秒朗读, 全部旁白合计不得超过 {total} 字"
+            f"(含标点), 每镜头平均不超过 {per_shot} 字。"
+            f"写完后逐镜头数一遍字数, 超了先删减再输出, 不要靠加快语速凑时长。")
+
 # ---- 引擎适配: 方案 -> script.yaml (走现有 validate_script, 不绕过) ----
 _STYLE_THEME = [(("影院", "电影", "深底", "深色"), "B-深底影院"),
                 (("图表", "扁平"), "C-扁平图表"),
@@ -252,11 +275,18 @@ def review_checklist(plan, base=None):
     validate_storyboard(plan)
     inp = plan["input"]
     total = estimate_total_sec(plan)
+    budget, _ = narration_budget(inp["duration_sec"], len(plan["shots"]))
+    chars = sum(len(s["narration"]) for s in plan["shots"])
+    ratio = total / inp["duration_sec"]
+    if ratio > 1 + DURATION_TOLERANCE:
+        duration_note = f"  ⚠ 超目标 {(ratio - 1) * 100:.0f}%, 旁白 {chars} 字 / 预算 {budget} 字, 需删约 {chars - budget} 字或调高目标"
+    elif ratio < 1 - DURATION_TOLERANCE:
+        duration_note = f"  ⚠ 低于目标 {(1 - ratio) * 100:.0f}%, 旁白 {chars} 字 / 预算 {budget} 字, 可补约 {budget - chars} 字或调低目标"
+    else:
+        duration_note = f"  (旁白 {chars} 字 / 预算 {budget} 字)"
     lines = [f"审核清单: {inp['topic']} (受众: {inp['audience']}; 目的: {inp['purpose']})",
              f"画幅 {inp['aspect']} / 风格 {inp['style']} / 主题 {theme_for_input(inp)}",
-             f"预计总时长 {total:.1f}s / 目标 {inp['duration_sec']}s"
-             + ("  ⚠ 偏差超过 50%, 请增删旁白或调整目标" 
-                if not 0.5 <= total / inp["duration_sec"] <= 1.5 else ""),
+             f"预计总时长 {total:.1f}s / 目标 {inp['duration_sec']}s" + duration_note,
              "-" * 60]
     for sh in plan["shots"]:
         assets = "; ".join(f"{a['kind']}:{a['description']}"
